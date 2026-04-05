@@ -252,7 +252,9 @@ Below are some preview screenshots of the E-SHOP platform. Add your project imag
  ![SS](./src/assets/ss/img7.png)
  ![SS](./src/assets/ss/img8.png)
  ![SS](./src/assets/ss/img9.png)
-
+<video src="./src/assets/ss/e-shop.mp4" controls muted autoplay loop width="600">
+  Your browser does not support the video tag.
+</video>
 
 ---
 
